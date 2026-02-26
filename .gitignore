@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+.ipynb_checkpoints/
+
+# data + models
+data/
+models/
+*.csv
+*.pth
+*.pt
+
+# environment
+.venv/
+venv/
+
+# OS junk
+.DS_Store
+Thumbs.db
